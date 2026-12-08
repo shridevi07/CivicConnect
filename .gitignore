@@ -4,7 +4,6 @@ backend/src/main/resources/application.properties
 .env
 .env.*
 !.env.example
-application-prod.properties
 
 # Logs
 logs/
